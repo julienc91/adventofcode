@@ -1,5 +1,5 @@
 import json
-from collections.abc import Callable, Iterator
+from collections.abc import Callable, Generator
 from contextlib import contextmanager
 from pathlib import Path
 
@@ -7,7 +7,7 @@ from pathlib import Path
 @contextmanager
 def pre_compute[T](
     builder: Callable[[], T], year: int, puzzle_id: int, cache_id: str = ""
-) -> Iterator[T]:
+) -> Generator[T]:
     cache_directory = Path(f"{year}") / Path(f"{puzzle_id:02d}")
     cache_filename = f".{cache_id or 'cache'}.json"
 

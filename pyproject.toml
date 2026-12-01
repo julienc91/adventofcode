@@ -3,13 +3,13 @@ name = "adventofcode"
 version = "0.1.0"
 description = ""
 authors = [{ name = "Julien Chaumont"}]
-requires-python = ">=3.14"
+requires-python = ">=3.15"
 
 dependencies = [
     "appdirs~=1.4.4",
     "beautifulsoup4~=4.15.0",
     "click~=8.5.1",
-    "httpx~=0.28.0",
+    "httpx~=0.29.0",
 ]
 
 [dependency-groups]
@@ -18,11 +18,11 @@ dev = [
     "pytest~=9.2.0",
     "pytest-benchmark~=5.3.1",
     "pytest-xdist~=3.8.0",
-    "ty~=0.0.109",
+    "ty~=1.0.0",
 ]
 
 [tool.ty.rules]
-invalid-method-override = "ignore"
+incompatible-method-override = "ignore"
 
 [tool.pytest.ini_options]
 addopts = "--benchmark-skip"

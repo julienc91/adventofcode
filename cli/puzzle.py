@@ -16,7 +16,7 @@ def puzzle() -> None:
 
 
 def validate_date(day: int | None, year: int | None) -> date:
-    today = date.today()  # noqa: DTZ011
+    today = date.today()
 
     if year is None:
         year = today.year

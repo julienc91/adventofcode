@@ -2,13 +2,13 @@ import contextlib
 import importlib
 import io
 import sys
-from collections.abc import Callable, Iterator
+from collections.abc import Callable, Generator
 from pathlib import Path
 from types import ModuleType
 
 
 @contextlib.contextmanager
-def override_stdin(stream: io.StringIO) -> Iterator[None]:
+def override_stdin(stream: io.StringIO) -> Generator[None]:
     original = sys.stdin
     sys.stdin = stream
     yield
