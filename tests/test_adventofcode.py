@@ -10,6 +10,7 @@ EXPECTED_RESULTS: dict[int, list[tuple[int, tuple[int | str, int | str]]]] = {
     2026: [
         (1, (33712536, 39373224)),
         (2, (3544, 5683)),
+        (3, (418, 2544)),
     ],
     2025: [
         (1, (1147, 6789)),
