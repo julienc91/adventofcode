@@ -14,6 +14,7 @@ EXPECTED_RESULTS: dict[int, list[tuple[int, tuple[int | str, int | str]]]] = {
         (4, (7934, 1684)),
         (5, (24342, 38080805)),
         (6, (972, "36,53")),
+        (8, ("sjgdckfjgdpsdcsj", "psgcdpskfjjscdps")),
     ],
     2025: [
         (1, (1147, 6789)),
